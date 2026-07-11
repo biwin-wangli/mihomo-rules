@@ -1,2 +1,6 @@
 payload:
+  #- DOMAIN-SUFFIX,example.com
+  #- DOMAIN,api.example.com
+  #- DOMAIN-SUFFIX,company-internal.com
+  #- IP-CIDR,1.2.3.4/32,no-resolve
   - DOMAIN,example.invalid
