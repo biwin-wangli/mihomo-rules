@@ -5,3 +5,4 @@ payload:
   #- IP-CIDR,1.2.3.4/32,no-resolve
   - DOMAIN-SUFFIX,sharedchat.cc
   - DOMAIN-SUFFIX,fpnpmcdn.net
+  - DOMAIN-SUFFIX,api.chy本尊.top
